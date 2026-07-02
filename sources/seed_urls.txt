@@ -1,0 +1,13 @@
+https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing
+https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf
+https://www.ftc.gov/business-guidance/industry/clothing-and-textiles
+https://www.ftc.gov/news-events/topics/tools-consumers/apparel-labeling
+https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule
+https://www.help.cbp.gov/s/article/Article-1070
+https://www.cbp.gov/trade/rulings/informed-compliance-publications/marking-country-origin-us-imports
+https://www.cpsc.gov/FAQ/Clothing
+https://www.cpsc.gov/Business--Manufacturing/Business-Education/Childrens-Products
+https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Flammable-Fabrics-Act
+https://single-market-economy.ec.europa.eu/sectors/textiles-ecosystem/textiles-leather-fur_en
+https://commission.europa.eu/topics/business-and-industry/doing-business-eu/eu-product-safety-and-labelling/product-safety_en
+https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng
